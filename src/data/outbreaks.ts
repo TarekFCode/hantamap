@@ -360,7 +360,7 @@ export const hantavirusOutbreaks: OutbreakDataPoint[] = [
     longitude: 104.1954,
     confirmedCases: 0,
     deaths: 0,
-    status: "monitoring",
+    status: "suspected",
   },
   {
     name: "Russia",
