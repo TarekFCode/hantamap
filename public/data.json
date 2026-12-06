@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T05:23:14.236Z",
+  "updatedAt": "2026-12-06T15:02:56.339Z",
   "source": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON601",
   "outbreaks": [
     {
@@ -240,7 +240,7 @@
       "longitude": 133.7751,
       "confirmedCases": 0,
       "deaths": 0,
-      "status": "monitoring"
+      "status": "suspected"
     },
     {
       "name": "Japan",
