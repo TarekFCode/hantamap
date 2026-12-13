@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T09:03:36.629Z",
+  "updatedAt": "2026-12-13T03:44:08.551Z",
   "source": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON601",
   "outbreaks": [
     {
@@ -598,6 +598,14 @@
       "name": "Malaysia",
       "latitude": 4.2105,
       "longitude": 101.9758,
+      "confirmedCases": 0,
+      "deaths": 0,
+      "status": "monitoring"
+    },
+    {
+      "name": "Serbia",
+      "latitude": 44.0165,
+      "longitude": 21.0059,
       "confirmedCases": 0,
       "deaths": 0,
       "status": "monitoring"
