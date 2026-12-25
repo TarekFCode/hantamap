@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T12:56:23.033Z",
+  "updatedAt": "2026-12-25T22:23:07.262Z",
   "source": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON601",
   "outbreaks": [
     {
@@ -614,6 +614,14 @@
       "name": "Belarus",
       "latitude": 53.7098,
       "longitude": 27.9534,
+      "confirmedCases": 0,
+      "deaths": 0,
+      "status": "monitoring"
+    },
+    {
+      "name": "Finland",
+      "latitude": 61.9241,
+      "longitude": 25.7482,
       "confirmedCases": 0,
       "deaths": 0,
       "status": "monitoring"
