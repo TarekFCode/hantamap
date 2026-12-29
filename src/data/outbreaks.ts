@@ -634,4 +634,12 @@ export const hantavirusOutbreaks: OutbreakDataPoint[] = [
     deaths: 0,
     status: "monitoring",
   },
+  {
+    name: "Cuba",
+    latitude: 21.5218,
+    longitude: -77.7812,
+    confirmedCases: 0,
+    deaths: 0,
+    status: "monitoring",
+  },
 ];

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T15:23:49.862Z",
+  "updatedAt": "2026-12-29T01:25:30.849Z",
   "source": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON601",
   "outbreaks": [
     {
@@ -622,6 +622,14 @@
       "name": "Finland",
       "latitude": 61.9241,
       "longitude": 25.7482,
+      "confirmedCases": 0,
+      "deaths": 0,
+      "status": "monitoring"
+    },
+    {
+      "name": "Cuba",
+      "latitude": 21.5218,
+      "longitude": -77.7812,
       "confirmedCases": 0,
       "deaths": 0,
       "status": "monitoring"
